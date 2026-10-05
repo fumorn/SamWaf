@@ -42,3 +42,11 @@ dist/
 **/data/.samwaf_log_export_executor.lock
 
 /*.txt
+# Independent management frontend development checkout (its own Git history).
+/web-dev/
+
+# Local development workspace file (references the uncommitted library checkout).
+/go.work
+
+# Local penetration-test lab: entirely developer-local, never part of the product.
+/pentest-lab/
